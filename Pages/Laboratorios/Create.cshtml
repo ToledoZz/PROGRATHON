@@ -1,0 +1,36 @@
+@page
+@model LabReservasApp.Pages.Laboratorios.CreateModel
+
+<div class="container mt-4">
+    <h2>Crear Laboratorio</h2>
+
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input asp-for="Laboratorio.Nombre" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Capacidad</label>
+            <input asp-for="Laboratorio.Capacidad" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Responsable</label>
+            <input asp-for="Laboratorio.Responsable" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Ubicación</label>
+            <input asp-for="Laboratorio.Ubicacion" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-success">
+            Guardar
+        </button>
+
+        <a asp-page="Index" class="btn btn-secondary">
+            Volver
+        </a>
+    </form>
+</div>

@@ -1,0 +1,44 @@
+@page
+@model LabReservasApp.Pages.Laboratorios.IndexModel
+@{
+    ViewData["Title"] = "Laboratorios";
+}
+
+<div class="container mt-4">
+    <h2>Listado de Laboratorios</h2>
+
+    <a asp-page="Create" class="btn btn-primary mb-3">
+        Nuevo Laboratorio
+    </a>
+
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Nombre</th>
+                <th>Capacidad</th>
+                <th>Responsable</th>
+                <th>Ubicación</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var lab in Model.Laboratorios)
+        {
+            <tr>
+                <td>@lab.Nombre</td>
+                <td>@lab.Capacidad</td>
+                <td>@lab.Responsable</td>
+                <td>@lab.Ubicacion</td>
+                <td>
+                    <form method="post" asp-page-handler="Delete">
+                        <input type="hidden" name="id" value="@lab.LaboratorioId" />
+                        <button type="submit" class="btn btn-danger btn-sm">
+                            Eliminar
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
