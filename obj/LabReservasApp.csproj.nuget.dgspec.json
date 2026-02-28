@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\cerda\\Downloads\\PROGRAT\\LabReservasApp\\LabReservasApp.csproj": {}
+    "C:\\Users\\cerda\\Downloads\\PROGRATHON-1\\LabReservasApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\cerda\\Downloads\\PROGRAT\\LabReservasApp\\LabReservasApp.csproj": {
+    "C:\\Users\\cerda\\Downloads\\PROGRATHON-1\\LabReservasApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\cerda\\Downloads\\PROGRAT\\LabReservasApp\\LabReservasApp.csproj",
+        "projectUniqueName": "C:\\Users\\cerda\\Downloads\\PROGRATHON-1\\LabReservasApp.csproj",
         "projectName": "LabReservasApp",
-        "projectPath": "C:\\Users\\cerda\\Downloads\\PROGRAT\\LabReservasApp\\LabReservasApp.csproj",
+        "projectPath": "C:\\Users\\cerda\\Downloads\\PROGRATHON-1\\LabReservasApp.csproj",
         "packagesPath": "C:\\Users\\cerda\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\cerda\\Downloads\\PROGRAT\\LabReservasApp\\obj\\",
+        "outputPath": "C:\\Users\\cerda\\Downloads\\PROGRATHON-1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\cerda\\AppData\\Roaming\\NuGet\\NuGet.Config"

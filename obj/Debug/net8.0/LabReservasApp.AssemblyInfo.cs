@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabReservasApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df7426e7a35901183a5596b02b44f60bcda9b9d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabReservasApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabReservasApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -11,5 +11,6 @@ namespace LabReservasApp.Data
         }
 
         public DbSet<Laboratorio> Laboratorios { get; set; }
+        public DbSet<Usuario> Usuarios { get; set; }
     }
 }

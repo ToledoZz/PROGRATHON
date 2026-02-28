@@ -1,0 +1,93 @@
+@page
+@model LabReservasApp.Pages.Usuarios.IndexModel
+@{
+    ViewData["Title"] = "Usuarios";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Listado de Usuarios</h2>
+        <a asp-page="Create" class="btn btn-success">+ Nuevo Usuario</a>
+    </div>
+
+    @if (!Model.Usuarios.Any())
+    {
+        <div class="alert alert-info">No hay usuarios registrados aún.</div>
+    }
+    else
+    {
+        <table class="table table-bordered table-hover" id="tablaUsuarios">
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Tipo</th>
+                    <th>Fecha Registro</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var usuario in Model.Usuarios)
+                {
+                    <tr>
+                        <td>@usuario.UsuarioId</td>
+                        <td>@usuario.Nombre</td>
+                        <td>@usuario.Correo</td>
+
+                        <td>
+                            @if (usuario.Tipo == "Profesor")
+                            {
+                                <span class="badge bg-success">Profesor</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-primary">Estudiante</span>
+                            }
+                        </td>
+
+                        <td>@usuario.FechaRegistro.ToString("dd/MM/yyyy HH:mm")</td>
+
+                        <td class="d-flex gap-2">
+
+                            <!-- BOTÓN EDITAR -->
+                            <a asp-page="Edit"
+                               asp-route-id="@usuario.UsuarioId"
+                               class="btn btn-warning btn-sm">
+                                Editar
+                            </a>
+
+                            <!-- BOTÓN ELIMINAR (Handler actual que ya usabas) -->
+                            <form method="post"
+                                  asp-page-handler="Delete"
+                                  onsubmit="return confirmarEliminacion('@usuario.Nombre')">
+
+                                <input type="hidden"
+                                       name="id"
+                                       value="@usuario.UsuarioId" />
+
+                                <button type="submit"
+                                        class="btn btn-danger btn-sm">
+                                    Eliminar
+                                </button>
+
+                            </form>
+
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <p class="text-muted">
+            Total: <strong>@Model.Usuarios.Count</strong> usuario(s)
+        </p>
+    }
+
+</div>
+
+@section Scripts {
+    <script src="~/js/progra.js"></script>
+}

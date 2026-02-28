@@ -1,0 +1,46 @@
+@page "{id:int}"
+@model LabReservasApp.Pages.Laboratorios.EditModel
+@{
+    ViewData["Title"] = "Editar Laboratorio";
+}
+
+<div class="container mt-4">
+    <h2>Editar Laboratorio</h2>
+
+    <form method="post">
+
+        <input type="hidden" asp-for="Laboratorio.LaboratorioId" />
+
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input asp-for="Laboratorio.Nombre" class="form-control" />
+            <span asp-validation-for="Laboratorio.Nombre" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Capacidad</label>
+            <input asp-for="Laboratorio.Capacidad" type="number" class="form-control" />
+            <span asp-validation-for="Laboratorio.Capacidad" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Responsable</label>
+            <input asp-for="Laboratorio.Responsable" class="form-control" />
+            <span asp-validation-for="Laboratorio.Responsable" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Ubicación</label>
+            <input asp-for="Laboratorio.Ubicacion" class="form-control" />
+            <span asp-validation-for="Laboratorio.Ubicacion" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Actualizar</button>
+        <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

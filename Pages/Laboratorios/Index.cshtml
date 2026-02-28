@@ -11,7 +11,7 @@
         Nuevo Laboratorio
     </a>
 
-    <table class="table table-bordered">
+    <table class="table table-bordered table-hover">
         <thead class="table-dark">
             <tr>
                 <th>Nombre</th>
@@ -21,6 +21,7 @@
                 <th>Acciones</th>
             </tr>
         </thead>
+
         <tbody>
         @foreach (var lab in Model.Laboratorios)
         {
@@ -29,13 +30,24 @@
                 <td>@lab.Capacidad</td>
                 <td>@lab.Responsable</td>
                 <td>@lab.Ubicacion</td>
-                <td>
+
+                <td class="d-flex gap-2">
+
+               
+                    <a asp-page="Edit"
+                       asp-route-id="@lab.LaboratorioId"
+                       class="btn btn-warning btn-sm">
+                        Editar
+                    </a>
+
+                    
                     <form method="post" asp-page-handler="Delete">
                         <input type="hidden" name="id" value="@lab.LaboratorioId" />
                         <button type="submit" class="btn btn-danger btn-sm">
-                            Eliminar
+                             Eliminar
                         </button>
                     </form>
+
                 </td>
             </tr>
         }
